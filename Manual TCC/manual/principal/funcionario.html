@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual - Gestão de Funcionários</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="../../index.html">ERPEX System</a></div>
+        <ul class="nav-links">
+            <li><a href="../../index.html">Início</a></li>
+            <li><a href="../index.html" class="active">Manual</a></li>
+            <li><a href="../../ajuda/index.html">Central de Ajuda</a></li>
+            <li><a href="#">Download</a></li>
+            <li><a href="../../sobre.html">Sobre</a></li>
+        </ul>
+        <div class="nav-actions"><a href="../login/como_logar.html" class="btn-primary">Login</a></div>
+    </nav>
+
+    <div class="manual-layout">
+        <aside class="sidebar">
+            <h3>Manual do Sistema</h3>
+            <ul id="sidebar-menu">
+                <li><a href="../index.html">1. Introdução</a></li>
+
+                <li class="has-submenu">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        2. Conta e Login
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="../login/como_logar.html">Como fazer login</a></li>
+                        <li><a href="../login/como_cadastrar.html">Como criar conta</a></li>
+                        <li><a href="#">Recuperar senha</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        3. Hub de Empresas
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="../hub/o_que_e_hub.html">O que é o Hub</a></li>
+                        <li><a href="#">Criar Empresa</a></li>
+                        <li><a href="#">Gerenciar Empresa</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu open">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        4. Tela Principal
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="caixa.html">Caixa / Vendas</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="produtos.html">Produtos</a></li>
+                        <li><a href="estoque.html">Estoque</a></li>
+                        <li><a href="movimentacao.html">Movimentação</a></li>
+                        <li><a href="funcionario.html">Funcionário</a></li>
+                        <li><a href="alteracoes.html">Alterações</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </aside>
+
+        <main class="manual-content">
+            <nav class="breadcrumbs">
+                <a href="../../index.html">Início</a>
+                <span class="separator">></span>
+                <a href="../index.html">Manual</a>
+                <span class="separator">></span>
+                <span>Funcionário</span>
+            </nav>
+
+            <section class="topic-section">
+                <h1>Gestão de Equipe (Funcionários)</h1>
+                <p>Cadastre e gerencie as permissões de quem opera o sistema no dia a dia.</p>
+
+                <div class="callout callout-info">
+                    <i></i>
+                    <div class="callout-content">
+                        <strong>Autonomia Controlada</strong>
+                        <p>Cada funcionário possui seu próprio login, permitindo rastear quem realizou cada venda ou
+                            alteração no estoque.</p>
+                    </div>
+                </div>
+
+                <h2>Como cadastrar um funcionário:</h2>
+                <ol>
+                    <li>Acesse o menu <strong>Funcionários</strong>.</li>
+                    <li>Clique em <strong>+ Novo Funcionário</strong>.</li>
+                    <li>Insira os dados básicos (Nome, Email, CPF).</li>
+                    <li>Defina o <strong>Nível de Acesso</strong>:
+                        <ul style="margin: 0.5rem 0 0 1rem; color: #cbd5e1;">
+                            <li><strong>Operador:</strong> Somente Caixa e Consultas básicas.</li>
+                            <li><strong>Gerente:</strong> Acesso a Estoque, Relatórios e Cancelamentos.</li>
+                        </ul>
+                    </li>
+                    <li>O sistema enviará um convite para o email do funcionário.</li>
+                </ol>
+
+                <div class="image-placeholder">
+                    <p>[IMAGEM TELA CADASTRO DE FUNCIONÁRIO]</p>
+                </div>
+
+                <div class="callout callout-warning">
+                    <i></i>
+                    <div class="callout-content">
+                        <strong>Lembrete de Segurança</strong>
+                        <p>Funcionários não possuem acesso ao Hub de Empresas. Eles são logados automaticamente na
+                            empresa vinculada.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Smart Guide -->
+            <div id="smart-guide" class="smart-guide hidden">
+                <div class="smart-guide-content">
+                    <span class="guide-badge">Próximo passo</span>
+                    <p id="smart-guide-text"></p>
+                    <a id="smart-guide-link" class="smart-guide-btn">Continuar</a>
+                </div>
+            </div>
+        </main>
+
+    </div>
+
+    <script src="../../script.js"></script>
+</body>
+
+</html>

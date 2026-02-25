@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual - Como Logar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="index.html">BrandLogo</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="manual.html" class="active">Manual</a></li>
+            <li><a href="#">Download</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="#">Suporte</a></li>
+        </ul>
+        <div class="nav-actions"><a href="#" class="btn-primary">Login</a></div>
+    </nav>
+
+    <div class="manual-layout">
+        <aside class="sidebar">
+            <h3>Navegação</h3>
+            <ul id="sidebar-menu">
+                <li class="has-submenu open">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        Login
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="manual_login_logar.html" class="active-topic">Como Logar</a></li>
+                        <li><a href="manual_login_cadastrar.html">Como Cadastrar</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        Empresa
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="manual_empresa_cadastro.html">Cadastro de Empresa</a></li>
+                        <li><a href="manual_empresa_menu.html">Menu da Empresa</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        Tela Principal
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="manual_principal_caixa.html">Caixa</a></li>
+                        <li><a href="manual_principal_dashboard.html">Dashboard</a></li>
+                        <li><a href="manual_principal_produtos.html">Produtos</a></li>
+                        <li><a href="manual_principal_estoque.html">Estoque</a></li>
+                        <li><a href="manual_principal_funcionario.html">Funcionário</a></li>
+                        <li><a href="manual_principal_alteracoes.html">Alterações</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </aside>
+
+        <main class="manual-content">
+            <section class="topic-section" style="margin-top: 0; padding-top: 0;">
+                <h1 style="font-size: 2.5rem; margin-bottom: 2rem; color: var(--text-color);">Como Logar</h1>
+
+                <article>
+                    <p>Para acessar sua conta, siga os passos abaixo:</p>
+                    <ol style="margin: 1.5rem 0 1.5rem 1.5rem; color: #cbd5e1; line-height: 1.8;">
+                        <li>Acesse a página inicial do sistema.</li>
+                        <li>Clique no botão <strong>"Login"</strong> no canto superior direito.</li>
+                        <li>Insira seu <strong>E-mail</strong> e <strong>Senha</strong>.</li>
+                        <li>Clique em <strong>"Entrar"</strong>.</li>
+                    </ol>
+                    <div class="image-placeholder">
+                        <p>[IMAGEM TELA LOGIN]</p>
+                    </div>
+                    <div class="note-box"><strong>Nota:</strong> Se esqueceu sua senha, utilize a opção "Esqueci minha
+                        senha".</div>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

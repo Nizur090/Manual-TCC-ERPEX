@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajuda - Regras do Sistema</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="../index.html">ERPEX System</a></div>
+        <ul class="nav-links">
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="../manual/index.html">Manual</a></li>
+            <li><a href="index.html" class="active">Central de Ajuda</a></li>
+            <li><a href="#">Download</a></li>
+            <li><a href="../sobre.html">Sobre</a></li>
+        </ul>
+        <div class="nav-actions"><a href="../manual/login/como_logar.html" class="btn-primary">Login</a></div>
+    </nav>
+
+    <div class="manual-layout">
+        <aside class="sidebar">
+            <h3>Categorias de Ajuda</h3>
+            <ul id="sidebar-menu">
+                <li><a href="index.html">Visão Geral</a></li>
+                <li><a href="conta_login.html">Conta e Login</a></li>
+                <li><a href="empresas.html">Empresas</a></li>
+                <li><a href="funcionarios.html">Funcionários</a></li>
+                <li><a href="vendas.html">Vendas e Caixa</a></li>
+                <li><a href="regras_sistema.html" class="active-topic">Regras do Sistema</a></li>
+            </ul>
+        </aside>
+
+        <main class="manual-content">
+            <nav class="breadcrumbs">
+                <a href="../index.html">Início</a>
+                <span class="separator">></span>
+                <a href="index.html">Central de Ajuda</a>
+                <span class="separator">></span>
+                <span>Regras do Sistema</span>
+            </nav>
+
+            <section class="topic-section">
+                <h1>Regras e Comportamentos do Sistema</h1>
+                <p style="margin-bottom: 2rem; color: #cbd5e1;">Entenda as regras de negócio, limitações e
+                    comportamentos automáticos do ERPEX System para usar o sistema de forma eficiente.</p>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">1. Por que não posso excluir um produto
+                        com vendas?</h3>
+                    <div class="callout callout-danger">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Integridade de Dados:</strong>
+                            <p>Produtos que possuem histórico de vendas não podem ser excluídos permanentemente. Isso
+                                preserva a integridade dos registros contábeis e fiscais. Se você não usa mais um
+                                produto, marque-o como "Inativo" em vez de excluir. Produtos inativos não aparecem no
+                                caixa, mas o histórico é mantido.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">2. Como funciona o controle de estoque
+                        automático?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Atualização Automática:</strong>
+                            <p>O estoque é atualizado automaticamente em tempo real a cada venda finalizada (dedução) ou
+                                entrada de produtos (adição). Cancelamentos de vendas também devolvem automaticamente os
+                                produtos ao estoque. Você pode consultar o histórico completo de movimentações em
+                                "Estoque" > "Movimentações".</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">3. O sistema permite vendas com estoque
+                        negativo?</h3>
+                    <div class="callout callout-warning">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Controle de Estoque:</strong>
+                            <p>Por padrão, o sistema bloqueia vendas de produtos com estoque zerado ou negativo. Isso
+                                evita inconsistências e garante controle adequado. Porém, o Dono pode habilitar a opção
+                                "Permitir Estoque Negativo" nas configurações da empresa para casos específicos (ex:
+                                vendas sob encomenda).</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">4. Por que alguns relatórios demoram para
+                        carregar?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Processamento de Dados:</strong>
+                            <p>Relatórios complexos (especialmente com períodos longos ou muitas transações) podem levar
+                                alguns segundos para processar. O sistema analisa grandes volumes de dados para gerar
+                                informações precisas. Para relatórios mais rápidos, use filtros específicos de data ou
+                                categorias.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">5. Como funciona o backup automático de
+                        dados?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Segurança de Dados:</strong>
+                            <p>O ERPEX System realiza backups automáticos diários de todos os dados da sua empresa. Os
+                                backups são armazenados em servidores seguros com criptografia. Em caso de necessidade,
+                                você pode solicitar a restauração de um backup específico através do suporte técnico.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">6. Posso usar o sistema offline?</h3>
+                    <div class="callout callout-danger">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Requisito de Conexão:</strong>
+                            <p>Não. O ERPEX System é uma solução baseada em nuvem que requer conexão constante com a
+                                internet. Isso garante sincronização em tempo real, backups automáticos e acesso de
+                                múltiplos dispositivos. Recomendamos ter uma conexão estável para melhor experiência.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">7. Quantos usuários podem acessar
+                        simultaneamente?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Acesso Simultâneo:</strong>
+                            <p>Não há limite de usuários simultâneos. Múltiplos funcionários podem usar o sistema ao
+                                mesmo tempo, cada um com seu próprio login. O sistema gerencia automaticamente conflitos
+                                (ex: dois usuários editando o mesmo produto) e mantém a integridade dos dados.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">8. Como funciona a auditoria de
+                        alterações?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Rastreabilidade Total:</strong>
+                            <p>Todas as alterações no sistema são registradas automaticamente: quem fez, quando fez e o
+                                que foi alterado. Isso inclui edições de produtos, ajustes de estoque, alterações de
+                                preços, vendas, etc. Acesse "Alterações" no menu principal para consultar o log completo
+                                de auditoria.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">9. O sistema possui integração fiscal?
+                    </h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Conformidade Fiscal:</strong>
+                            <p>Sim! O ERPEX System está preparado para emissão de documentos fiscais (NF-e, NFC-e) e
+                                cálculo automático de impostos. A configuração fiscal é feita por empresa e pode incluir
+                                diferentes regimes tributários (Simples Nacional, Lucro Presumido, etc.). Consulte o
+                                manual de configuração fiscal para detalhes.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">10. Como são calculados os impostos nas
+                        vendas?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Cálculo Automático:</strong>
+                            <p>Os impostos são calculados automaticamente com base nas configurações fiscais da empresa
+                                e do produto. O sistema considera: regime tributário, NCM do produto, alíquotas de ICMS,
+                                PIS, COFINS, etc. Você pode visualizar o detalhamento dos impostos em cada venda através
+                                do relatório fiscal.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <div class="callout callout-warning">
+                    <i></i>
+                    <div class="callout-content">
+                        <strong>Importante - Configurações</strong>
+                        <p>Mantenha as configurações fiscais da sua empresa sempre atualizadas. Erros nas configurações
+                            podem resultar em cálculos incorretos de impostos. Em caso de dúvida, consulte seu contador
+                            ou o suporte técnico.</p>
+                    </div>
+                </div>
+
+                <div
+                    style="margin-top: 3rem; padding: 1.5rem; background: rgba(99, 102, 241, 0.1); border-radius: 8px; border-left: 4px solid var(--primary-color);">
+                    <h3 style="color: var(--text-color); margin-bottom: 0.5rem;">Ainda tem dúvidas sobre regras do
+                        sistema?</h3>
+                    <p style="margin-bottom: 1rem; color: #cbd5e1;">Consulte nossa <a href="../manual/index.html"
+                            style="color: var(--primary-color); text-decoration: underline;">Documentação Completa</a>
+                        ou entre em contato com o suporte técnico para esclarecimentos específicos.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

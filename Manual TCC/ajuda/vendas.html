@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajuda - Vendas e Caixa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="../index.html">ERPEX System</a></div>
+        <ul class="nav-links">
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="../manual/index.html">Manual</a></li>
+            <li><a href="index.html" class="active">Central de Ajuda</a></li>
+            <li><a href="#">Download</a></li>
+            <li><a href="../sobre.html">Sobre</a></li>
+        </ul>
+        <div class="nav-actions"><a href="../manual/login/como_logar.html" class="btn-primary">Login</a></div>
+    </nav>
+
+    <div class="manual-layout">
+        <aside class="sidebar">
+            <h3>Categorias de Ajuda</h3>
+            <ul id="sidebar-menu">
+                <li><a href="index.html">Visão Geral</a></li>
+                <li><a href="conta_login.html">Conta e Login</a></li>
+                <li><a href="empresas.html">Empresas</a></li>
+                <li><a href="funcionarios.html">Funcionários</a></li>
+                <li><a href="vendas.html" class="active-topic">Vendas e Caixa</a></li>
+                <li><a href="regras_sistema.html">Regras do Sistema</a></li>
+            </ul>
+        </aside>
+
+        <main class="manual-content">
+            <nav class="breadcrumbs">
+                <a href="../index.html">Início</a>
+                <span class="separator">></span>
+                <a href="index.html">Central de Ajuda</a>
+                <span class="separator">></span>
+                <span>Vendas e Caixa</span>
+            </nav>
+
+            <section class="topic-section">
+                <h1>Dúvidas sobre Vendas e Caixa</h1>
+                <p style="margin-bottom: 2rem; color: #cbd5e1;">Encontre respostas para as perguntas mais comuns sobre
+                    operações de venda, gerenciamento de caixa e processos do PDV no ERPEX System.</p>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">1. Por que um produto não aparece no
+                        caixa?</h3>
+                    <div class="callout callout-warning">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Causas Prováveis:</strong>
+                            <ul style="margin: 0.5rem 0 0 1rem; color: #cbd5e1;">
+                                <li><strong>Produto sem estoque:</strong> O sistema ERPEX bloqueia vendas de itens com
+                                    saldo zerado por padrão.</li>
+                                <li><strong>Produto Inativo:</strong> Verifique se o item não foi marcado como "Inativo"
+                                    no cadastro.</li>
+                                <li><strong>Vencimento:</strong> Produtos com data de validade expirada são removidos
+                                    automaticamente do PDV.</li>
+                                <li><strong>Preço zerado:</strong> Itens sem valor de venda configurado não podem ser
+                                    vendidos.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">2. O dashboard não mostra os dados de
+                        hoje. Por quê?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Sincronização:</strong>
+                            <p>O dashboard é atualizado a cada fechamento de venda. Se os dados não aparecem, verifique
+                                se a venda foi realmente concluída ou se o caixa ainda está aberto com vendas pendentes.
+                                Clique em "Atualizar" para forçar a sincronização.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">3. Como cancelar uma venda já finalizada?
+                    </h3>
+                    <div class="callout callout-danger">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Cancelamento de Vendas:</strong>
+                            <p>Vendas finalizadas podem ser canceladas em até 24 horas através de "Vendas" > "Histórico"
+                                > "Cancelar Venda". Você precisará informar o motivo do cancelamento.
+                                <strong>Importante:</strong> O cancelamento devolve automaticamente os produtos ao
+                                estoque e ajusta o caixa. Vendas com mais de 24 horas requerem autorização especial.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">4. Por que não consigo fechar o caixa?
+                    </h3>
+                    <div class="callout callout-warning">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Requisitos para Fechamento:</strong>
+                            <p>O caixa só pode ser fechado se não houver vendas pendentes (não finalizadas). Verifique
+                                se todas as vendas foram concluídas ou canceladas. Além disso, você precisa informar o
+                                valor real em dinheiro no caixa para conferência. Se houver diferença, o sistema
+                                solicitará justificativa.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">5. O que fazer quando o caixa está com
+                        diferença?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Gestão de Diferenças:</strong>
+                            <p>Ao fechar o caixa, informe o valor real contado. Se houver diferença (sobra ou falta), o
+                                sistema solicitará uma justificativa que ficará registrada no histórico. Diferenças
+                                frequentes podem indicar necessidade de treinamento ou revisão de processos. Acesse
+                                "Relatórios" > "Fechamentos de Caixa" para análise.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">6. Posso ter mais de um caixa aberto ao
+                        mesmo tempo?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Múltiplos Caixas:</strong>
+                            <p>Sim! Você pode ter múltiplos caixas abertos simultaneamente, cada um vinculado a um
+                                funcionário diferente. Isso é útil para empresas com vários pontos de venda ou turnos.
+                                Cada caixa mantém seu próprio saldo e histórico independente. No fechamento, os valores
+                                são consolidados no relatório geral.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">7. Como fazer sangria do caixa?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Processo de Sangria:</strong>
+                            <p>Com o caixa aberto, acesse "Caixa" > "Sangria". Informe o valor a ser retirado e o motivo
+                                (ex: depósito bancário, pagamento de fornecedor). A sangria é registrada automaticamente
+                                e deduzida do saldo do caixa. Recomenda-se fazer sangrias periódicas para evitar excesso
+                                de dinheiro no caixa físico.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">8. Vendas podem ser editadas depois de
+                        finalizadas?</h3>
+                    <div class="callout callout-danger">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Imutabilidade de Vendas:</strong>
+                            <p>Não. Por questões fiscais e de auditoria, vendas finalizadas não podem ser editadas. Se
+                                houver erro, você deve cancelar a venda original (dentro de 24h) e criar uma nova venda
+                                correta. Isso garante a integridade dos registros contábeis e fiscais.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">9. Como aplicar desconto em uma venda?
+                    </h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Tipos de Desconto:</strong>
+                            <p>Você pode aplicar desconto de duas formas:<br><br>
+                                <strong>Por item:</strong> Clique no produto no carrinho e informe o desconto (% ou
+                                valor fixo).<br>
+                                <strong>Na venda total:</strong> Antes de finalizar, use o botão "Desconto" para aplicar
+                                um desconto geral.<br><br>
+                                Descontos acima de um limite configurável podem requerer autorização do gerente.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">10. O que acontece se eu fechar o sistema
+                        com o caixa aberto?</h3>
+                    <div class="callout callout-warning">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Persistência de Dados:</strong>
+                            <p>Não há problema! O caixa permanece aberto e todas as vendas são salvas automaticamente.
+                                Quando você fizer login novamente, o caixa continuará no estado em que estava. Porém, é
+                                recomendado fechar o caixa ao final do expediente para ter controle financeiro diário
+                                adequado.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <div class="callout callout-info">
+                    <i></i>
+                    <div class="callout-content">
+                        <strong>Dica - Boas Práticas</strong>
+                        <p>Faça fechamentos de caixa diários para manter o controle financeiro. Realize sangrias quando
+                            o valor em dinheiro ultrapassar um limite seguro. Treine sua equipe sobre os procedimentos
+                            corretos de venda e fechamento.</p>
+                    </div>
+                </div>
+
+                <div
+                    style="margin-top: 3rem; padding: 1.5rem; background: rgba(99, 102, 241, 0.1); border-radius: 8px; border-left: 4px solid var(--primary-color);">
+                    <h3 style="color: var(--text-color); margin-bottom: 0.5rem;">Precisa de mais informações?</h3>
+                    <p style="margin-bottom: 1rem; color: #cbd5e1;">Consulte nosso <a
+                            href="../manual/principal/caixa.html"
+                            style="color: var(--primary-color); text-decoration: underline;">Manual sobre Caixa e
+                            Vendas</a> para instruções detalhadas sobre operações do PDV.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

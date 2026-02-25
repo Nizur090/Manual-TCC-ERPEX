@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre - ERPEX System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 4rem 2rem;
+            text-align: center;
+            color: white;
+            margin-bottom: 3rem;
+        }
+
+        .about-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .about-hero p {
+            font-size: 1.25rem;
+            opacity: 0.95;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .about-section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem 3rem;
+        }
+
+        .about-content {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .about-content h2 {
+            color: #667eea;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .about-content h3 {
+            color: #cbd5e1;
+            font-size: 1.5rem;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .about-content p {
+            color: #cbd5e1;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .about-content ul {
+            color: #cbd5e1;
+            line-height: 1.8;
+            margin: 1rem 0 1rem 2rem;
+        }
+
+        .about-content li {
+            margin-bottom: 0.5rem;
+        }
+
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .tech-card {
+            background: rgba(102, 126, 234, 0.1);
+            border: 1px solid rgba(102, 126, 234, 0.3);
+            border-radius: 8px;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .tech-card h4 {
+            color: #667eea;
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .tech-card p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 1.5rem;
+        }
+
+        .team-member {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .team-member-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin: 0 auto 1rem;
+        }
+
+        .team-member h4 {
+            color: #e2e8f0;
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .team-member p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+        }
+
+        .highlight-box {
+            background: rgba(102, 126, 234, 0.15);
+            border-left: 4px solid #667eea;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 4px;
+        }
+
+        .highlight-box p {
+            margin: 0;
+            color: #cbd5e1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="index.html">ERPEX System</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="manual/index.html">Manual</a></li>
+            <li><a href="ajuda/index.html">Central de Ajuda</a></li>
+            <li><a href="#download">Download</a></li>
+            <li><a href="sobre.html" class="active">Sobre</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="manual/login/como_logar.html" class="btn-primary">Login</a>
+        </div>
+    </nav>
+
+    <div class="about-hero">
+        <h1>Sobre o ERPEX System</h1>
+        <p>Sistema de Gestão Empresarial desenvolvido como Trabalho de Conclusão de Curso</p>
+    </div>
+
+    <div class="about-section">
+        <!-- O que é o ERPEX -->
+        <div class="about-content">
+            <h2>📋 O que é o ERPEX System?</h2>
+            <p>
+                O ERPEX System é um sistema completo de gestão empresarial (ERP) desenvolvido especialmente para
+                pequenas e médias empresas que buscam otimizar seus processos de vendas, estoque e gestão de equipe.
+            </p>
+            <p>
+                Com uma interface moderna e intuitiva, o sistema oferece funcionalidades essenciais para o
+                dia a dia empresarial, incluindo:
+            </p>
+            <ul>
+                <li><strong>Ponto de Venda (PDV)</strong> ultrarrápido e eficiente</li>
+                <li><strong>Dashboard em tempo real</strong> com métricas de vendas e estoque</li>
+                <li><strong>Controle de estoque</strong> com alertas automáticos</li>
+                <li><strong>Gestão de funcionários</strong> com controle de permissões</li>
+                <li><strong>Multi-empresas</strong> para gerenciar múltiplos negócios</li>
+                <li><strong>Auditoria completa</strong> de todas as operações</li>
+            </ul>
+        </div>
+
+        <!-- Sobre o Projeto TCC -->
+        <div class="about-content">
+            <h2>🎓 Sobre o Projeto TCC</h2>
+
+            <div class="highlight-box">
+                <p><strong>Instituição:</strong> [Nome da Instituição de Ensino]</p>
+                <p><strong>Curso:</strong> [Nome do Curso]</p>
+                <p><strong>Ano/Semestre:</strong> 2026</p>
+            </div>
+
+            <h3>Objetivo do Projeto</h3>
+            <p>
+                Este projeto foi desenvolvido com o objetivo de criar uma solução prática e eficiente para
+                gestão empresarial, aplicando os conhecimentos adquiridos ao longo do curso em um sistema
+                real e funcional.
+            </p>
+
+            <h3>Justificativa</h3>
+            <p>
+                Muitas pequenas empresas enfrentam dificuldades para gerenciar vendas, estoque e equipe de
+                forma integrada. Sistemas comerciais costumam ser caros e complexos. O ERPEX System foi
+                criado para preencher essa lacuna, oferecendo uma solução acessível, moderna e fácil de usar.
+            </p>
+
+            <h3>Metodologia</h3>
+            <p>
+                O desenvolvimento seguiu metodologias ágeis, com ciclos iterativos de planejamento,
+                implementação e testes. A arquitetura foi projetada para ser escalável, segura e de
+                fácil manutenção.
+            </p>
+        </div>
+
+        <!-- Tecnologias Utilizadas -->
+        <div class="about-content">
+            <h2>💻 Tecnologias Utilizadas</h2>
+            <p>
+                O ERPEX System foi construído utilizando tecnologias modernas e consolidadas no mercado:
+            </p>
+
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <h4>Frontend</h4>
+                    <p>HTML5, CSS3, JavaScript</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Backend</h4>
+                    <p>[Tecnologia utilizada]</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Banco de Dados</h4>
+                    <p>[Banco de dados utilizado]</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Segurança</h4>
+                    <p>Criptografia, Autenticação JWT</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Equipe -->
+        <div class="about-content">
+            <h2>👥 Equipe de Desenvolvimento</h2>
+
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="team-member-icon">👨‍💻</div>
+                    <h4>[Nome do Desenvolvedor 1]</h4>
+                    <p>Desenvolvedor Full Stack</p>
+                    <p style="margin-top: 0.5rem; font-size: 0.85rem;">[email@exemplo.com]</p>
+                </div>
+
+                <div class="team-member">
+                    <div class="team-member-icon">👨‍💻</div>
+                    <h4>[Nome do Desenvolvedor 2]</h4>
+                    <p>Desenvolvedor Full Stack</p>
+                    <p style="margin-top: 0.5rem; font-size: 0.85rem;">[email@exemplo.com]</p>
+                </div>
+
+                <div class="team-member">
+                    <div class="team-member-icon">👨‍🏫</div>
+                    <h4>[Nome do Orientador]</h4>
+                    <p>Professor Orientador</p>
+                    <p style="margin-top: 0.5rem; font-size: 0.85rem;">[email@exemplo.com]</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Funcionalidades Principais -->
+        <div class="about-content">
+            <h2>⚡ Funcionalidades Principais</h2>
+
+            <h3>Gestão de Vendas</h3>
+            <ul>
+                <li>PDV otimizado para alta performance</li>
+                <li>Processamento rápido de transações</li>
+                <li>Histórico completo de vendas</li>
+                <li>Relatórios detalhados</li>
+            </ul>
+
+            <h3>Controle de Estoque</h3>
+            <ul>
+                <li>Cadastro de produtos com código de barras</li>
+                <li>Alertas de estoque mínimo</li>
+                <li>Controle de validade</li>
+                <li>Movimentações de entrada e saída</li>
+            </ul>
+
+            <h3>Gestão de Equipe</h3>
+            <ul>
+                <li>Cadastro de funcionários</li>
+                <li>Controle de permissões por perfil</li>
+                <li>Auditoria de ações</li>
+                <li>Histórico de operações</li>
+            </ul>
+
+            <h3>Dashboard e Relatórios</h3>
+            <ul>
+                <li>Métricas em tempo real</li>
+                <li>Produtos mais vendidos</li>
+                <li>Análise de desempenho</li>
+                <li>Alertas e notificações</li>
+            </ul>
+        </div>
+
+        <!-- Contato e Suporte -->
+        <div class="about-content">
+            <h2>📞 Contato e Suporte</h2>
+            <p>
+                Para dúvidas, sugestões ou suporte técnico, consulte nossa
+                <a href="ajuda/index.html" style="color: #667eea; text-decoration: underline;">Central de Ajuda</a>
+                ou acesse o <a href="manual/index.html" style="color: #667eea; text-decoration: underline;">Manual
+                    Completo</a>.
+            </p>
+
+            <div class="highlight-box" style="margin-top: 1.5rem;">
+                <p><strong>📧 E-mail:</strong> [email de contato]</p>
+                <p><strong>🌐 Website:</strong> [site do projeto]</p>
+                <p><strong>📱 GitHub:</strong> [repositório do projeto]</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- VLibras - Acessibilidade em Libras -->
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+</body>
+
+</html>

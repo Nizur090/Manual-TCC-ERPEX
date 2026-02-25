@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual - Recuperar Senha</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="../../index.html">ERPEX System</a></div>
+        <ul class="nav-links">
+            <li><a href="../../index.html">Início</a></li>
+            <li><a href="../index.html" class="active">Manual</a></li>
+            <li><a href="../../ajuda/index.html">Central de Ajuda</a></li>
+            <li><a href="#download">Download</a></li>
+            <li><a href="../../sobre.html">Sobre</a></li>
+        </ul>
+        <div class="nav-actions"><a href="como_logar.html" class="btn-primary">Login</a></div>
+    </nav>
+
+    <div class="manual-layout">
+        <aside class="sidebar">
+            <h3>Manual do Sistema</h3>
+            <ul id="sidebar-menu">
+                <li><a href="../index.html">1. Introdução</a></li>
+
+                <li class="has-submenu open">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        2. Conta e Login
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="como_logar.html">Como fazer login</a></li>
+                        <li><a href="como_cadastrar.html">Como criar conta</a></li>
+                        <li><a href="recuperar_senha.html" class="active-topic">Recuperar senha</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        3. Hub de Empresas
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="../hub/o_que_e_hub.html">O que é o Hub</a></li>
+                        <li><a href="#">Criar Empresa</a></li>
+                        <li><a href="#">Gerenciar Empresa</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        4. Tela Principal
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="../principal/caixa.html">Caixa / Vendas</a></li>
+                        <li><a href="../principal/dashboard.html">Dashboard</a></li>
+                        <li><a href="../principal/produtos.html">Produtos</a></li>
+                        <li><a href="../principal/estoque.html">Estoque</a></li>
+                        <li><a href="../principal/movimentacao.html">Movimentação</a></li>
+                        <li><a href="../principal/funcionario.html">Funcionário</a></li>
+                        <li><a href="../principal/alteracoes.html">Alterações</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </aside>
+
+        <main class="manual-content">
+            <nav class="breadcrumbs">
+                <a href="../../index.html">Início</a>
+                <span class="separator">></span>
+                <a href="../index.html">Manual</a>
+                <span class="separator">></span>
+                <span>Recuperar senha</span>
+            </nav>
+
+            <section class="topic-section">
+                <h1>Como recuperar sua senha</h1>
+                <p>Esqueceu sua senha? Não se preocupe, o processo de recuperação é simples e seguro.</p>
+
+                <h2>Passo a Passo</h2>
+                <ol>
+                    <li>Na tela de login, clique no link <strong>"Esqueci minha senha"</strong>.</li>
+                    <li>Digite o <strong>e-mail cadastrado</strong> na sua conta.</li>
+                    <li>Clique em <strong>Enviar link de recuperação</strong>.</li>
+                    <li>Acesse sua caixa de entrada e procure o e-mail do ERPEX System.</li>
+                    <li>Clique no link de recuperação (válido por 24 horas).</li>
+                    <li>Crie uma <strong>nova senha</strong> forte e segura.</li>
+                    <li>Confirme a nova senha.</li>
+                    <li>Clique em <strong>Redefinir Senha</strong>.</li>
+                </ol>
+
+                <div class="image-placeholder">
+                    <p>[IMAGEM TELA DE RECUPERAÇÃO DE SENHA]</p>
+                </div>
+
+                <div class="callout callout-info">
+                    <i></i>
+                    <div class="callout-content">
+                        <strong>Dica de Segurança</strong>
+                        <p>Use uma senha com no mínimo 8 caracteres, combinando letras maiúsculas, minúsculas, números e
+                            símbolos.</p>
+                    </div>
+                </div>
+
+                <h2>Não recebeu o e-mail?</h2>
+                <p>Se o e-mail de recuperação não chegar em até 5 minutos, verifique:</p>
+                <ul>
+                    <li>A pasta de <strong>spam/lixo eletrônico</strong></li>
+                    <li>Se o e-mail digitado está correto</li>
+                    <li>Se você possui uma conta ativa no sistema</li>
+                </ul>
+
+                <div class="callout callout-warning">
+                    <i></i>
+                    <div class="callout-content">
+                        <strong>Link Expirado?</strong>
+                        <p>Os links de recuperação são válidos por apenas 24 horas por motivos de segurança. Caso
+                            expire, basta solicitar um novo link repetindo o processo.</p>
+                    </div>
+                </div>
+
+                <h2>Problemas Persistentes?</h2>
+                <p>Se você continuar com dificuldades para recuperar sua senha:</p>
+                <ul>
+                    <li>Entre em contato com o administrador do sistema</li>
+                    <li>Verifique se sua conta não foi desativada</li>
+                    <li>Consulte a <a href="../../ajuda/conta_login.html" style="color: var(--primary-color);">Central
+                            de Ajuda</a> para mais informações</li>
+                </ul>
+            </section>
+
+            <!-- Smart Guide -->
+            <div id="smart-guide" class="smart-guide hidden">
+                <div class="smart-guide-content">
+                    <span class="guide-badge">Próximo passo</span>
+                    <p id="smart-guide-text"></p>
+                    <a id="smart-guide-link" class="smart-guide-btn">Continuar</a>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../../script.js"></script>
+</body>
+
+</html>

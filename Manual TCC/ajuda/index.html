@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central de Ajuda - ERPEX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="../index.html">ERPEX System</a></div>
+        <ul class="nav-links">
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="../manual/index.html">Manual</a></li>
+            <li><a href="index.html" class="active">Central de Ajuda</a></li>
+            <li><a href="#">Download</a></li>
+            <li><a href="../sobre.html">Sobre</a></li>
+        </ul>
+        <div class="nav-actions"><a href="../manual/login/como_logar.html" class="btn-primary">Login</a></div>
+    </nav>
+
+    <div class="manual-layout">
+        <aside class="sidebar">
+            <h3>Categorias de Ajuda</h3>
+            <ul id="sidebar-menu">
+                <li><a href="index.html" class="active-topic">Visão Geral</a></li>
+                <li><a href="conta_login.html">Conta e Login</a></li>
+                <li><a href="empresas.html">Empresas</a></li>
+                <li><a href="funcionarios.html">Funcionários</a></li>
+                <li><a href="vendas.html">Vendas e Caixa</a></li>
+                <li><a href="regras_sistema.html">Regras do Sistema</a></li>
+            </ul>
+        </aside>
+
+        <main class="manual-content">
+            <nav class="breadcrumbs">
+                <a href="../index.html">Início</a>
+                <span class="separator">></span>
+                <span>Central de Ajuda</span>
+            </nav>
+
+            <section class="topic-section">
+                <h1>Central de Ajuda</h1>
+                <p>Encontre respostas para dúvidas sobre regras de negócio e comportamentos do sistema.</p>
+
+                <div
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-top: 2rem;">
+                    <div
+                        style="background: rgba(255,255,255,0.05); padding: 1.5rem; border-radius: 12px; border: 1px solid var(--nav-border);">
+                        <h3 style="margin-bottom: 0.5rem; color: var(--primary-color);">Dúvidas de Acesso</h3>
+                        <p style="font-size: 0.9rem; color: #94a3b8;">Por que meu funcionário não acessa o hub? Como
+                            recuperar senha?</p>
+                        <a href="conta_login.html"
+                            style="color: var(--primary-color); font-size: 0.85rem; text-decoration: none; font-weight: 600;">Ver
+                            mais →</a>
+                    </div>
+
+                    <div
+                        style="background: rgba(255,255,255,0.05); padding: 1.5rem; border-radius: 12px; border: 1px solid var(--nav-border);">
+                        <h3 style="margin-bottom: 0.5rem; color: var(--primary-color);">Regras de Empresa</h3>
+                        <p style="font-size: 0.9rem; color: #94a3b8;">Por que não consigo excluir uma empresa com
+                            vendas?</p>
+                        <a href="empresas.html"
+                            style="color: var(--primary-color); font-size: 0.85rem; text-decoration: none; font-weight: 600;">Ver
+                            mais →</a>
+                    </div>
+                </div>
+
+                <div class="callout callout-info" style="margin-top: 3rem;">
+                    <i></i>
+                    <div class="callout-content">
+                        <strong>Não encontrou o que precisava?</strong>
+                        <p>Se sua dúvida é técnica sobre "como clicar", consulte nosso <a href="../manual/index.html"
+                                style="color: #fff; text-decoration: underline;">Manual de Instruções</a>.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

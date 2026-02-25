@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajuda - Funcionários</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="../index.html">ERPEX System</a></div>
+        <ul class="nav-links">
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="../manual/index.html">Manual</a></li>
+            <li><a href="index.html" class="active">Central de Ajuda</a></li>
+            <li><a href="#">Download</a></li>
+            <li><a href="../sobre.html">Sobre</a></li>
+        </ul>
+        <div class="nav-actions"><a href="../manual/login/como_logar.html" class="btn-primary">Login</a></div>
+    </nav>
+
+    <div class="manual-layout">
+        <aside class="sidebar">
+            <h3>Categorias de Ajuda</h3>
+            <ul id="sidebar-menu">
+                <li><a href="index.html">Visão Geral</a></li>
+                <li><a href="conta_login.html">Conta e Login</a></li>
+                <li><a href="empresas.html">Empresas</a></li>
+                <li><a href="funcionarios.html" class="active-topic">Funcionários</a></li>
+                <li><a href="vendas.html">Vendas e Caixa</a></li>
+                <li><a href="regras_sistema.html">Regras do Sistema</a></li>
+            </ul>
+        </aside>
+
+        <main class="manual-content">
+            <nav class="breadcrumbs">
+                <a href="../index.html">Início</a>
+                <span class="separator">></span>
+                <a href="index.html">Central de Ajuda</a>
+                <span class="separator">></span>
+                <span>Funcionários</span>
+            </nav>
+
+            <section class="topic-section">
+                <h1>Dúvidas sobre Funcionários</h1>
+                <p style="margin-bottom: 2rem; color: #cbd5e1;">Encontre respostas para as perguntas mais comuns sobre
+                    cadastro, gerenciamento e permissões de funcionários no ERPEX System.</p>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">1. Como adicionar um novo funcionário?
+                    </h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Cadastro de Funcionário:</strong>
+                            <p>Acesse a empresa desejada, vá em "Funcionários" > "Adicionar Novo". Preencha nome
+                                completo, e-mail (que será usado para login), cargo e defina as permissões de acesso. O
+                                funcionário receberá um e-mail com instruções para criar sua senha e acessar o sistema.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">2. Como definir permissões para
+                        funcionários?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Sistema de Permissões:</strong>
+                            <p>Ao cadastrar ou editar um funcionário, você pode definir permissões específicas: acesso
+                                ao caixa, gestão de produtos, visualização de relatórios financeiros, gerenciamento de
+                                estoque, etc. As permissões são granulares e podem ser ajustadas a qualquer momento em
+                                "Funcionários" > "Editar" > "Permissões".</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">3. Posso ter o mesmo funcionário em duas
+                        empresas?</h3>
+                    <div class="callout callout-warning">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Contas Separadas:</strong>
+                            <p>Não. Cada funcionário está vinculado a uma única empresa. Se um funcionário trabalha em
+                                duas empresas diferentes, ele precisará de duas contas com e-mails distintos. Isso
+                                garante separação de dados e logs de auditoria específicos para cada empresa.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">4. Como remover ou desativar um
+                        funcionário?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Desativação vs. Exclusão:</strong>
+                            <p><strong>Desativar:</strong> Vá em "Funcionários" > "Gerenciar" > "Desativar". O
+                                funcionário perde acesso imediatamente, mas todo histórico de ações é
+                                preservado.<br><br>
+                                <strong>Excluir:</strong> Funcionários com histórico de vendas ou movimentações não
+                                podem ser excluídos permanentemente por questões de auditoria. Use a desativação.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">5. O que acontece quando um funcionário é
+                        desativado?</h3>
+                    <div class="callout callout-warning">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Efeitos da Desativação:</strong>
+                            <p>O funcionário perde acesso imediato ao sistema. Se houver um caixa aberto em nome dele,
+                                será necessário fechá-lo antes da desativação. Todo histórico de vendas, movimentações e
+                                alterações permanece registrado no sistema para fins de auditoria.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">6. Como alterar a senha de um
+                        funcionário?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Redefinição de Senha:</strong>
+                            <p>Como Dono, você pode forçar a redefinição de senha em "Funcionários" > "Gerenciar" >
+                                "Redefinir Senha". O funcionário receberá um e-mail com link para criar uma nova senha.
+                                Alternativamente, o próprio funcionário pode usar a opção "Esqueci minha senha" na tela
+                                de login.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">7. Funcionários podem ver dados de outros
+                        funcionários?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Privacidade de Dados:</strong>
+                            <p>Por padrão, funcionários comuns não têm acesso aos dados de outros funcionários (senhas,
+                                informações pessoais, histórico individual). Apenas o Dono da empresa tem acesso
+                                completo à gestão de funcionários. Você pode conceder permissão "Gerenciar Funcionários"
+                                a funcionários específicos se necessário.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">8. Quantos funcionários posso cadastrar?
+                    </h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Limite de Funcionários:</strong>
+                            <p>Não há limite de funcionários por empresa no ERPEX System. Você pode cadastrar quantos
+                                funcionários precisar, cada um com suas permissões específicas. O sistema foi projetado
+                                para escalar conforme o crescimento do seu negócio.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">9. Como funciona o histórico de ações dos
+                        funcionários?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Auditoria e Rastreabilidade:</strong>
+                            <p>Todas as ações realizadas por funcionários são registradas automaticamente: vendas,
+                                alterações de produtos, movimentações de estoque, aberturas e fechamentos de caixa. Você
+                                pode consultar o histórico completo em "Alterações" ou filtrar por funcionário
+                                específico em "Relatórios" > "Auditoria".</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">10. Posso transferir um funcionário entre
+                        empresas?</h3>
+                    <div class="callout callout-danger">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Impossibilidade de Transferência:</strong>
+                            <p>Não. Funcionários não podem ser transferidos entre empresas devido à separação de dados e
+                                histórico de auditoria. Se um funcionário precisa trabalhar em outra empresa, você deve
+                                cadastrá-lo novamente na nova empresa (pode usar o mesmo e-mail se ele não estiver
+                                vinculado a outra conta).</p>
+                        </div>
+                    </div>
+                </article>
+
+                <div class="callout callout-warning">
+                    <i></i>
+                    <div class="callout-content">
+                        <strong>Importante - Segurança</strong>
+                        <p>Revise periodicamente as permissões dos funcionários e desative contas de ex-funcionários
+                            imediatamente. Isso garante a segurança dos dados da sua empresa e a integridade dos logs de
+                            auditoria.</p>
+                    </div>
+                </div>
+
+                <div
+                    style="margin-top: 3rem; padding: 1.5rem; background: rgba(99, 102, 241, 0.1); border-radius: 8px; border-left: 4px solid var(--primary-color);">
+                    <h3 style="color: var(--text-color); margin-bottom: 0.5rem;">Precisa de mais informações?</h3>
+                    <p style="margin-bottom: 1rem; color: #cbd5e1;">Consulte nosso <a
+                            href="../manual/principal/funcionario.html"
+                            style="color: var(--primary-color); text-decoration: underline;">Manual sobre
+                            Funcionários</a> para instruções detalhadas sobre gerenciamento de equipe.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

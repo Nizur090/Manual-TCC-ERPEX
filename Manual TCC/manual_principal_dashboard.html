@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual - Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="index.html">BrandLogo</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="manual.html" class="active">Manual</a></li>
+            <li><a href="#">Download</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="#">Suporte</a></li>
+        </ul>
+        <div class="nav-actions"><a href="#" class="btn-primary">Login</a></div>
+    </nav>
+
+    <div class="manual-layout">
+        <aside class="sidebar">
+            <h3>Navegação</h3>
+            <ul id="sidebar-menu">
+                <li class="has-submenu">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        Login
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="manual_login_logar.html">Como Logar</a></li>
+                        <li><a href="manual_login_cadastrar.html">Como Cadastrar</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        Empresa
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="manual_empresa_cadastro.html">Cadastro de Empresa</a></li>
+                        <li><a href="manual_empresa_menu.html">Menu da Empresa</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu open">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        Tela Principal
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="manual_principal_caixa.html">Caixa</a></li>
+                        <li><a href="manual_principal_dashboard.html" class="active-topic">Dashboard</a></li>
+                        <li><a href="manual_principal_produtos.html">Produtos</a></li>
+                        <li><a href="manual_principal_estoque.html">Estoque</a></li>
+                        <li><a href="manual_principal_funcionario.html">Funcionário</a></li>
+                        <li><a href="manual_principal_alteracoes.html">Alterações</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </aside>
+
+        <main class="manual-content">
+            <section class="topic-section" style="margin-top: 0; padding-top: 0;">
+                <h1 style="font-size: 2.5rem; margin-bottom: 2rem; color: var(--text-color);">Dashboard</h1>
+
+                <article>
+                    <p>Acompanhe os resultados do seu negócio em tempo real:</p>
+                    <ul style="margin: 1.5rem 0 1.5rem 1.5rem; color: #cbd5e1; line-height: 1.8;">
+                        <li><strong>Gráficos de Vendas:</strong> Visualize o faturamento diário, semanal e mensal.</li>
+                        <li><strong>Top Produtos:</strong> Veja quais itens são os mais vendidos.</li>
+                        <li><strong>Alertas de Estoque:</strong> Notificações sobre produtos com baixa quantidade.</li>
+                    </ul>
+                    <div class="image-placeholder">
+                        <p>[IMAGEM TELA DASHBOARD]</p>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

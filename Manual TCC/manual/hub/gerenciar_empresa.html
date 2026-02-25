@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual - Gerenciar Empresa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="../../index.html">ERPEX System</a></div>
+        <ul class="nav-links">
+            <li><a href="../../index.html">Início</a></li>
+            <li><a href="../index.html" class="active">Manual</a></li>
+            <li><a href="../../ajuda/index.html">Central de Ajuda</a></li>
+            <li><a href="#download">Download</a></li>
+            <li><a href="../../sobre.html">Sobre</a></li>
+        </ul>
+        <div class="nav-actions"><a href="../login/como_logar.html" class="btn-primary">Login</a></div>
+    </nav>
+
+    <div class="manual-layout">
+        <aside class="sidebar">
+            <h3>Manual do Sistema</h3>
+            <ul id="sidebar-menu">
+                <li><a href="../index.html">1. Introdução</a></li>
+
+                <li class="has-submenu">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        2. Conta e Login
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="../login/como_logar.html">Como fazer login</a></li>
+                        <li><a href="../login/como_cadastrar.html">Como criar conta</a></li>
+                        <li><a href="../login/recuperar_senha.html">Recuperar senha</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu open">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        3. Hub de Empresas
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="o_que_e_hub.html">O que é o Hub</a></li>
+                        <li><a href="criar_empresa.html">Criar Empresa</a></li>
+                        <li><a href="gerenciar_empresa.html" class="active-topic">Gerenciar Empresa</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        4. Tela Principal
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="../principal/caixa.html">Caixa / Vendas</a></li>
+                        <li><a href="../principal/dashboard.html">Dashboard</a></li>
+                        <li><a href="../principal/produtos.html">Produtos</a></li>
+                        <li><a href="../principal/estoque.html">Estoque</a></li>
+                        <li><a href="../principal/movimentacao.html">Movimentação</a></li>
+                        <li><a href="../principal/funcionario.html">Funcionário</a></li>
+                        <li><a href="../principal/alteracoes.html">Alterações</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </aside>
+
+        <main class="manual-content">
+            <nav class="breadcrumbs">
+                <a href="../../index.html">Início</a>
+                <span class="separator">></span>
+                <a href="../index.html">Manual</a>
+                <span class="separator">></span>
+                <span>Gerenciar Empresa</span>
+            </nav>
+
+            <section class="topic-section">
+                <h1>Como gerenciar suas empresas</h1>
+                <p>Edite informações, desative unidades ou visualize o status de cada empresa cadastrada no seu Hub.</p>
+
+                <h2>Acessar as Configurações da Empresa</h2>
+                <ol>
+                    <li>No Hub de Empresas, localize o card da empresa que deseja gerenciar.</li>
+                    <li>Clique no ícone de <strong>⚙️ Configurações</strong> (geralmente no canto do card).</li>
+                    <li>Você será direcionado para o painel de gerenciamento.</li>
+                </ol>
+
+                <div class="image-placeholder">
+                    <p>[IMAGEM HUB COM CARDS DE EMPRESAS]</p>
+                </div>
+
+                <h2>Operações Disponíveis</h2>
+
+                <h3>1. Editar Informações Básicas</h3>
+                <p>Você pode atualizar:</p>
+                <ul>
+                    <li>Nome fantasia ou razão social</li>
+                    <li>Endereço e telefone</li>
+                    <li>Logo da empresa</li>
+                    <li>Horário de funcionamento</li>
+                </ul>
+                <p><strong>Nota:</strong> O CNPJ não pode ser alterado após o cadastro por questões de segurança fiscal.
+                </p>
+
+                <h3>2. Desativar Empresa</h3>
+                <p>Se você não deseja mais operar uma unidade, pode desativá-la temporariamente:</p>
+                <ol>
+                    <li>Acesse as configurações da empresa.</li>
+                    <li>Role até a seção <strong>"Zona de Perigo"</strong>.</li>
+                    <li>Clique em <strong>Desativar Empresa</strong>.</li>
+                    <li>Confirme a ação.</li>
+                </ol>
+
+                <div class="callout callout-warning">
+                    <i></i>
+                    <div class="callout-content">
+                        <strong>Desativar vs Excluir</strong>
+                        <p>Empresas desativadas ficam ocultas no Hub, mas podem ser reativadas a qualquer momento. Já a
+                            exclusão permanente só é permitida se não houver histórico de vendas ou estoque.</p>
+                    </div>
+                </div>
+
+                <h3>3. Visualizar Estatísticas Rápidas</h3>
+                <p>No card de cada empresa no Hub, você pode ver:</p>
+                <ul>
+                    <li>Número de funcionários ativos</li>
+                    <li>Total de produtos cadastrados</li>
+                    <li>Status operacional (Ativa/Inativa)</li>
+                    <li>Última venda registrada</li>
+                </ul>
+
+                <div class="callout callout-danger">
+                    <i></i>
+                    <div class="callout-content">
+                        <strong>Exclusão Permanente</strong>
+                        <p>Para excluir definitivamente uma empresa, ela não pode ter nenhum registro de vendas,
+                            produtos ou funcionários vinculados. Consulte a <a href="../../ajuda/empresas.html"
+                                style="color: #fff; text-decoration: underline;">Central de Ajuda</a> para mais detalhes
+                            sobre as regras de exclusão.</p>
+                    </div>
+                </div>
+
+                <h2>Alternância entre Empresas</h2>
+                <p>Para trocar de empresa durante o uso:</p>
+                <ol>
+                    <li>Clique no nome da empresa atual (geralmente no topo da tela).</li>
+                    <li>Você será redirecionado ao Hub.</li>
+                    <li>Selecione a empresa desejada clicando no card correspondente.</li>
+                </ol>
+            </section>
+
+            <!-- Smart Guide -->
+            <div id="smart-guide" class="smart-guide hidden">
+                <div class="smart-guide-content">
+                    <span class="guide-badge">Próximo passo</span>
+                    <p id="smart-guide-text"></p>
+                    <a id="smart-guide-link" class="smart-guide-btn">Continuar</a>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../../script.js"></script>
+</body>
+
+</html>

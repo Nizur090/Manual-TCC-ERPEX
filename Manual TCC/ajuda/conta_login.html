@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajuda - Conta e Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="../index.html">ERPEX System</a></div>
+        <ul class="nav-links">
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="../manual/index.html">Manual</a></li>
+            <li><a href="index.html" class="active">Central de Ajuda</a></li>
+            <li><a href="#">Download</a></li>
+            <li><a href="../sobre.html">Sobre</a></li>
+        </ul>
+        <div class="nav-actions"><a href="../manual/login/como_logar.html" class="btn-primary">Login</a></div>
+    </nav>
+
+    <div class="manual-layout">
+        <aside class="sidebar">
+            <h3>Categorias de Ajuda</h3>
+            <ul id="sidebar-menu">
+                <li><a href="index.html">Visão Geral</a></li>
+                <li><a href="conta_login.html" class="active-topic">Conta e Login</a></li>
+                <li><a href="empresas.html">Empresas</a></li>
+                <li><a href="funcionarios.html">Funcionários</a></li>
+                <li><a href="vendas.html">Vendas e Caixa</a></li>
+                <li><a href="regras_sistema.html">Regras do Sistema</a></li>
+            </ul>
+        </aside>
+
+        <main class="manual-content">
+            <nav class="breadcrumbs">
+                <a href="../index.html">Início</a>
+                <span class="separator">></span>
+                <a href="index.html">Central de Ajuda</a>
+                <span class="separator">></span>
+                <span>Conta e Login</span>
+            </nav>
+
+            <section class="topic-section">
+                <h1>Dúvidas sobre Conta e Login</h1>
+                <p style="margin-bottom: 2rem; color: #cbd5e1;">Encontre respostas para as perguntas mais comuns sobre
+                    criação de conta, login e gerenciamento de acesso no ERPEX System.</p>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">1. Como criar uma conta no ERPEX System?
+                    </h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Passo a Passo:</strong>
+                            <p>Acesse a tela de login e clique em "Criar conta". Preencha seu nome completo, e-mail
+                                válido e crie uma senha forte (mínimo 8 caracteres). Após o cadastro, você receberá um
+                                e-mail de confirmação. Clique no link para ativar sua conta e fazer o primeiro login.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">2. Esqueci minha senha. Como recuperá-la?
+                    </h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Recuperação de Senha:</strong>
+                            <p>Na tela de login, clique em "Esqueci minha senha". Digite o e-mail cadastrado e você
+                                receberá um link de recuperação válido por 24 horas. Clique no link, defina uma nova
+                                senha e faça login normalmente. Se não receber o e-mail, verifique a pasta de spam.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">3. Por que minha conta foi bloqueada após
+                        várias tentativas de login?</h3>
+                    <div class="callout callout-warning">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Segurança Automática:</strong>
+                            <p>Por questões de segurança, o sistema bloqueia temporariamente a conta após 5 tentativas
+                                incorretas de senha. O bloqueio dura 15 minutos. Após esse período, você pode tentar
+                                novamente. Se não lembrar da senha, use a opção "Esqueci minha senha" para recuperá-la.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">4. Posso usar o mesmo e-mail para criar
+                        múltiplas contas?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>E-mail Único:</strong>
+                            <p>Não. Cada e-mail pode estar associado a apenas uma conta no sistema. Isso garante a
+                                segurança e a rastreabilidade das operações. Se você precisa gerenciar múltiplas
+                                empresas, use uma única conta de Dono que terá acesso ao Hub de Empresas.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">5. Qual a diferença entre conta de Dono e
+                        conta de Funcionário?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Tipos de Conta:</strong>
+                            <p><strong>Dono:</strong> Tem acesso total ao sistema, incluindo o Hub de Empresas,
+                                configurações, relatórios financeiros e gestão de funcionários. Pode criar e gerenciar
+                                múltiplas empresas.<br><br>
+                                <strong>Funcionário:</strong> Acesso limitado conforme permissões definidas pelo dono. É
+                                vinculado a uma única empresa e direcionado automaticamente para ela após o login, sem
+                                acesso ao Hub.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">6. Por que meu funcionário não tem acesso
+                        ao Hub de Empresas?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Regra de Negócio:</strong>
+                            <p>O sistema ERPEX foi projetado para evitar conflitos de acesso. Funcionários são
+                                vinculados diretamente a uma única empresa, sendo direcionados automaticamente após o
+                                login. Somente o perfil de Dono possui acesso ao Hub para gerenciar múltiplas empresas.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">7. Posso alterar meu e-mail de login
+                        depois de criar a conta?</h3>
+                    <div class="callout callout-warning">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Alteração de E-mail:</strong>
+                            <p>Sim, mas apenas o Dono da conta pode fazer essa alteração. Acesse "Meu Perfil" >
+                                "Configurações de Conta" > "Alterar E-mail". Você precisará confirmar a alteração
+                                através de um link enviado para o novo e-mail. O e-mail antigo deixará de funcionar
+                                imediatamente após a confirmação.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">8. Por que preciso criar duas contas se o
+                        funcionário trabalha em duas empresas?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Segurança de Dados:</strong>
+                            <p>Cada conta de funcionário está associada a apenas uma empresa. Isso garante que as
+                                permissões e logs de operações sejam específicos para aquela unidade de negócio,
+                                evitando erros de caixa ou estoque entre filiais. Para trabalhar em duas empresas, o
+                                funcionário precisa de dois logins distintos.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">9. Como faço para desativar ou excluir
+                        minha conta?</h3>
+                    <div class="callout callout-danger">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Exclusão de Conta:</strong>
+                            <p>Para desativar sua conta, acesse "Meu Perfil" > "Configurações" > "Desativar Conta". A
+                                conta ficará inativa, mas os dados serão preservados. Para exclusão permanente, entre em
+                                contato com o suporte. <strong>Atenção:</strong> Contas de Dono só podem ser excluídas
+                                se não houver empresas ativas vinculadas.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="margin-bottom: 3rem;">
+                    <h3 style="color: var(--text-color); margin-bottom: 1rem;">10. O sistema possui autenticação de dois
+                        fatores (2FA)?</h3>
+                    <div class="callout callout-info">
+                        <i></i>
+                        <div class="callout-content">
+                            <strong>Segurança Adicional:</strong>
+                            <p>Sim! Você pode ativar a autenticação de dois fatores em "Meu Perfil" > "Segurança" >
+                                "Ativar 2FA". Após ativado, você precisará inserir um código enviado por e-mail ou SMS a
+                                cada login. Isso adiciona uma camada extra de proteção à sua conta, especialmente
+                                recomendado para contas de Dono.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <div class="callout callout-danger">
+                    <i></i>
+                    <div class="callout-content">
+                        <strong>Importante - Segurança</strong>
+                        <p>O compartilhamento de senhas entre funcionários é estritamente desencorajado para manter a
+                            integridade dos logs de auditoria. Cada usuário deve ter sua própria conta com credenciais
+                            únicas.</p>
+                    </div>
+                </div>
+
+                <div
+                    style="margin-top: 3rem; padding: 1.5rem; background: rgba(99, 102, 241, 0.1); border-radius: 8px; border-left: 4px solid var(--primary-color);">
+                    <h3 style="color: var(--text-color); margin-bottom: 0.5rem;">Ainda tem dúvidas?</h3>
+                    <p style="margin-bottom: 1rem; color: #cbd5e1;">Consulte nosso <a
+                            href="../manual/login/como_logar.html"
+                            style="color: var(--primary-color); text-decoration: underline;">Manual Completo</a> ou
+                        entre em contato com o suporte técnico.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual - Como Criar Empresa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="../../index.html">ERPEX System</a></div>
+        <ul class="nav-links">
+            <li><a href="../../index.html">Início</a></li>
+            <li><a href="../index.html" class="active">Manual</a></li>
+            <li><a href="../../ajuda/index.html">Central de Ajuda</a></li>
+            <li><a href="#download">Download</a></li>
+            <li><a href="../../sobre.html">Sobre</a></li>
+        </ul>
+        <div class="nav-actions"><a href="../login/como_logar.html" class="btn-primary">Login</a></div>
+    </nav>
+
+    <div class="manual-layout">
+        <aside class="sidebar">
+            <h3>Manual do Sistema</h3>
+            <ul id="sidebar-menu">
+                <li><a href="../index.html">1. Introdução</a></li>
+
+                <li class="has-submenu">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        2. Conta e Login
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="../login/como_logar.html">Como fazer login</a></li>
+                        <li><a href="../login/como_cadastrar.html">Como criar conta</a></li>
+                        <li><a href="../login/recuperar_senha.html">Recuperar senha</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu open">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        3. Hub de Empresas
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="o_que_e_hub.html">O que é o Hub</a></li>
+                        <li><a href="criar_empresa.html" class="active-topic">Criar Empresa</a></li>
+                        <li><a href="gerenciar_empresa.html">Gerenciar Empresa</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        4. Tela Principal
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="../principal/caixa.html">Caixa / Vendas</a></li>
+                        <li><a href="../principal/dashboard.html">Dashboard</a></li>
+                        <li><a href="../principal/produtos.html">Produtos</a></li>
+                        <li><a href="../principal/estoque.html">Estoque</a></li>
+                        <li><a href="../principal/movimentacao.html">Movimentação</a></li>
+                        <li><a href="../principal/funcionario.html">Funcionário</a></li>
+                        <li><a href="../principal/alteracoes.html">Alterações</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </aside>
+
+        <main class="manual-content">
+            <nav class="breadcrumbs">
+                <a href="../../index.html">Início</a>
+                <span class="separator">></span>
+                <a href="../index.html">Manual</a>
+                <span class="separator">></span>
+                <span>Criar Empresa</span>
+            </nav>
+
+            <section class="topic-section">
+                <h1>Como criar uma nova empresa</h1>
+                <p>Cadastre sua primeira empresa ou adicione novas filiais ao seu Hub de forma rápida e organizada.</p>
+
+                <div class="callout callout-info">
+                    <i></i>
+                    <div class="callout-content">
+                        <strong>Pré-requisito</strong>
+                        <p>Para criar uma empresa, você precisa ter feito login com uma conta de <strong>Dono</strong>.
+                            Funcionários não têm acesso ao Hub de Empresas.</p>
+                    </div>
+                </div>
+
+                <h2>Passo a Passo</h2>
+                <ol>
+                    <li>Após fazer login, você será direcionado automaticamente para o <strong>Hub de Empresas</strong>.
+                    </li>
+                    <li>Clique no botão <strong>+ Nova Empresa</strong> (geralmente no canto superior direito).</li>
+                    <li>Preencha as informações obrigatórias:
+                        <ul style="margin: 0.5rem 0 0 1rem; color: #cbd5e1;">
+                            <li><strong>Nome da Empresa:</strong> Razão social ou nome fantasia</li>
+                            <li><strong>CNPJ:</strong> Cadastro Nacional de Pessoa Jurídica (apenas números)</li>
+                            <li><strong>Endereço:</strong> Localização física do estabelecimento</li>
+                            <li><strong>Telefone:</strong> Contato principal</li>
+                        </ul>
+                    </li>
+                    <li>Configure informações opcionais:
+                        <ul style="margin: 0.5rem 0 0 1rem; color: #cbd5e1;">
+                            <li>Logo da empresa (imagem)</li>
+                            <li>E-mail corporativo</li>
+                            <li>Horário de funcionamento</li>
+                        </ul>
+                    </li>
+                    <li>Revise todas as informações inseridas.</li>
+                    <li>Clique em <strong>Criar Empresa</strong>.</li>
+                </ol>
+
+                <div class="image-placeholder">
+                    <p>[IMAGEM FORMULÁRIO DE CADASTRO DE EMPRESA]</p>
+                </div>
+
+                <div class="callout callout-warning">
+                    <i></i>
+                    <div class="callout-content">
+                        <strong>CNPJ Único</strong>
+                        <p>Cada CNPJ pode ser cadastrado apenas uma vez no sistema. Se você tentar cadastrar um CNPJ já
+                            existente, receberá uma mensagem de erro.</p>
+                    </div>
+                </div>
+
+                <h2>Após a criação</h2>
+                <p>Depois de criar a empresa, você poderá:</p>
+                <ul>
+                    <li>Acessá-la diretamente clicando no card no Hub</li>
+                    <li>Adicionar funcionários vinculados a ela</li>
+                    <li>Cadastrar produtos e iniciar operações</li>
+                    <li>Editar informações básicas a qualquer momento</li>
+                </ul>
+
+                <div class="callout callout-info">
+                    <i></i>
+                    <div class="callout-content">
+                        <strong>Próximo Passo</strong>
+                        <p>Após criar sua empresa, o próximo passo é <a href="../principal/produtos.html"
+                                style="color: #fff; text-decoration: underline;">cadastrar seus produtos</a> para
+                            começar a operar.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Smart Guide -->
+            <div id="smart-guide" class="smart-guide hidden">
+                <div class="smart-guide-content">
+                    <span class="guide-badge">Próximo passo</span>
+                    <p id="smart-guide-text"></p>
+                    <a id="smart-guide-link" class="smart-guide-btn">Continuar</a>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="../../script.js"></script>
+</body>
+
+</html>

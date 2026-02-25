@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual - Movimentação</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="../../index.html">ERPEX System</a></div>
+        <ul class="nav-links">
+            <li><a href="../../index.html">Início</a></li>
+            <li><a href="../index.html" class="active">Manual</a></li>
+            <li><a href="../../ajuda/index.html">Central de Ajuda</a></li>
+            <li><a href="#">Download</a></li>
+            <li><a href="../../sobre.html">Sobre</a></li>
+        </ul>
+        <div class="nav-actions"><a href="../login/como_logar.html" class="btn-primary">Login</a></div>
+    </nav>
+
+    <div class="manual-layout">
+        <aside class="sidebar">
+            <h3>Manual do Sistema</h3>
+            <ul id="sidebar-menu">
+                <li><a href="../index.html">1. Introdução</a></li>
+
+                <li class="has-submenu">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        2. Conta e Login
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="../login/como_logar.html">Como fazer login</a></li>
+                        <li><a href="../login/como_cadastrar.html">Como criar conta</a></li>
+                        <li><a href="../login/recuperar_senha.html">Recuperar senha</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        3. Hub de Empresas
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="../hub/o_que_e_hub.html">O que é o Hub</a></li>
+                        <li><a href="../hub/criar_empresa.html">Criar Empresa</a></li>
+                        <li><a href="../hub/gerenciar_empresa.html">Gerenciar Empresa</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu open">
+                    <a href="javascript:void(0)" class="menu-toggle">
+                        4. Tela Principal
+                        <span class="chevron">▼</span>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="caixa.html">Caixa / Vendas</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="produtos.html">Produtos</a></li>
+                        <li><a href="estoque.html">Estoque</a></li>
+                        <li><a href="movimentacao.html" class="active-topic">Movimentação</a></li>
+                        <li><a href="funcionario.html">Funcionário</a></li>
+                        <li><a href="alteracoes.html">Alterações</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </aside>
+
+        <main class="manual-content">
+            <nav class="breadcrumbs">
+                <a href="../../index.html">Início</a>
+                <span class="separator">></span>
+                <a href="../index.html">Manual</a>
+                <span class="separator">></span>
+                <span>Movimentação</span>
+            </nav>
+
+            <section class="topic-section">
+                <h1>Movimentação Financeira e de Estoque</h1>
+                <p>Acompanhe e gerencie todas as movimentações financeiras e de estoque do seu negócio em um único
+                    lugar.</p>
+
+                <div class="callout callout-info">
+                    <i></i>
+                    <div class="callout-content">
+                        <strong>Controle Total</strong>
+                        <p>A tela de Movimentação permite visualizar entradas, saídas, transferências e ajustes
+                            realizados no sistema.</p>
+                    </div>
+                </div>
+
+                <h2>Tipos de Movimentação</h2>
+
+                <h3>1. Movimentação de Estoque</h3>
+                <p>Registre e acompanhe todas as alterações no inventário:</p>
+                <ul>
+                    <li><strong>Entrada de Produtos:</strong> Registro de compras e recebimentos de mercadorias.</li>
+                    <li><strong>Saída de Produtos:</strong> Vendas, devoluções e perdas de estoque.</li>
+                    <li><strong>Transferências:</strong> Movimentação entre filiais ou depósitos.</li>
+                    <li><strong>Ajustes Manuais:</strong> Correções de inventário e acertos de estoque.</li>
+                </ul>
+
+                <h3>2. Movimentação Financeira</h3>
+                <p>Visualize o fluxo de caixa e transações financeiras:</p>
+                <ul>
+                    <li><strong>Entradas:</strong> Recebimentos de vendas, pagamentos de clientes.</li>
+                    <li><strong>Saídas:</strong> Pagamentos a fornecedores, despesas operacionais.</li>
+                    <li><strong>Sangrias e Reforços:</strong> Retiradas e adições de dinheiro no caixa.</li>
+                    <li><strong>Fechamento de Caixa:</strong> Resumo das movimentações do período.</li>
+                </ul>
+
+                <div class="image-placeholder">
+                    <p>[IMAGEM TELA DE MOVIMENTAÇÃO]</p>
+                </div>
+
+                <h2>Como Consultar Movimentações</h2>
+                <ol>
+                    <li>Acesse o menu <strong>Movimentação</strong> na tela principal.</li>
+                    <li>Selecione o <strong>tipo de movimentação</strong> que deseja consultar (Estoque ou Financeira).
+                    </li>
+                    <li>Defina o <strong>período</strong> de consulta (hoje, semana, mês ou personalizado).</li>
+                    <li>Aplique <strong>filtros</strong> adicionais se necessário (produto, funcionário, forma de
+                        pagamento).</li>
+                    <li>Visualize o relatório detalhado com todas as transações.</li>
+                </ol>
+
+                <div class="callout callout-warning">
+                    <i></i>
+                    <div class="callout-content">
+                        <strong>Auditoria Automática</strong>
+                        <p>Todas as movimentações são registradas com data, hora, usuário responsável e justificativa
+                            quando aplicável.</p>
+                    </div>
+                </div>
+
+                <h2>Relatórios Disponíveis</h2>
+                <ul>
+                    <li><strong>Relatório de Entradas e Saídas:</strong> Visão geral do fluxo de caixa.</li>
+                    <li><strong>Histórico de Estoque:</strong> Rastreamento completo de cada produto.</li>
+                    <li><strong>Movimentações por Período:</strong> Análise temporal das operações.</li>
+                    <li><strong>Movimentações por Funcionário:</strong> Auditoria de ações por usuário.</li>
+                </ul>
+
+                <div class="callout callout-info">
+                    <i></i>
+                    <div class="callout-content">
+                        <strong>Exportação de Dados</strong>
+                        <p>Todos os relatórios podem ser exportados em formato PDF ou Excel para análise externa ou
+                            arquivo contábil.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Smart Guide -->
+            <div id="smart-guide" class="smart-guide hidden">
+                <div class="smart-guide-content">
+                    <span class="guide-badge">Próximo passo</span>
+                    <p id="smart-guide-text"></p>
+                    <a id="smart-guide-link" class="smart-guide-btn">Continuar</a>
+                </div>
+            </div>
+        </main>
+
+    </div>
+
+    <script src="../../script.js"></script>
+</body>
+
+</html>
